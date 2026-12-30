@@ -3,7 +3,8 @@
 Chat tạo prompt chuẩn
 
 
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/f02f26d3-8942-4eed-a121-ed27e8b7ca07" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/b3273ff8-1794-4390-9cba-f65e55d4c564" />
+
 
 Sử dụng Google AI studio tạp App từ prompt 
 
