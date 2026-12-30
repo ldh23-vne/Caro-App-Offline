@@ -1,22 +1,15 @@
-# Cờ Caro - Ứng dụng Android
- 
-Bài tập số 2, học phần Phát triển ứng dụng trên thiết bị di động (TEE0419).
- 
-## Ý tưởng
-Game cờ caro quen thuộc với sinh viên, chơi được mọi lúc trên điện thoại, không cần mạng.
- 
-## Chức năng chính
-- Chơi 2 người hoặc chơi với máy trên bàn 15x15
-- Thắng khi có 5 quân liên tiếp
-- Đi lại, ván mới, tính tỉ số
- 
-## Công nghệ
-Kotlin, Jetpack Compose. Mã nguồn được sinh bằng Google AI Studio.
- 
-## Cách chạy
-Clone repo, mở bằng Android Studio, chờ Gradle Sync rồi bấm Run.
- 
-## Tác giả
-- Họ tên: Lù Đình Hưng
-- Mã sinh viên: K235480106033
-- Lớp: K59KTP.K01
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/1b98c927-f696-479d-81c1-9a78cc1c5160" />
+
+Chat tạo prompt chuẩn
+
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/f02f26d3-8942-4eed-a121-ed27e8b7ca07" />
+
+Sử dụng Google AI studio tạp App từ prompt 
+
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/71d00f62-ddbc-461a-9571-71816ca582b2" />
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/f65a84a8-abb3-4294-9924-4335225ab31a" />
+
+Đăng nhập github và tạo repo
