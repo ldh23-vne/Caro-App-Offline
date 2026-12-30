@@ -5,6 +5,8 @@ Chat tạo prompt chuẩn
 
 <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/b3273ff8-1794-4390-9cba-f65e55d4c564" />
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/ed4ec2ac-c7d4-47a3-976b-9a0f247a21e6" />
+
 
 Sử dụng Google AI studio tạp App từ prompt 
 
@@ -14,3 +16,5 @@ Sử dụng Google AI studio tạp App từ prompt
 <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/f65a84a8-abb3-4294-9924-4335225ab31a" />
 
 Đăng nhập github và tạo repo
+
+
